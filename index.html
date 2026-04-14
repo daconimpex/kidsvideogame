@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta -->
+    <title>Video Game for Kids | Fun Color Prediction Game</title>
+    <meta name="title" content="Video Game for Kids - Play Fun Color Prediction Game Online">
+    <meta name="description" content="Play an exciting video game for kids with a fun color prediction challenge. Enjoy safe and engaging entertainment for children including TV video game for kids and handheld options.">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+        }
+        .game-box {
+            background: white;
+            color: black;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .color-btn {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: none;
+            margin: 10px;
+            cursor: pointer;
+        }
+        #result {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-5">
+        <h1>Video Game for Kids</h1>
+
+        <p>
+            Video game for kids is a fun and engaging way to improve focus and decision-making skills through interactive play. This simple color prediction game is designed especially for children who enjoy hand video game for kids, TV video game for kids, and safe online entertainment.
+        </p>
+
+        <div class="game-box mt-4">
+            <h3>Color Prediction Game</h3>
+            <p>Guess which color will be selected!</p>
+
+            <div>
+                <button class="color-btn" style="background:red;" onclick="playGame('red')"></button>
+                <button class="color-btn" style="background:green;" onclick="playGame('green')"></button>
+                <button class="color-btn" style="background:blue;" onclick="playGame('blue')"></button>
+            </div>
+
+            <p id="result"></p>
+        </div>
+
+        <div class="mt-5">
+            <h4>Related Keywords</h4>
+            <p>
+                video game for kids tv, hand video game for kids, tv video game for kids, online video game for kids, fun learning video game for kids, safe games for children
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function playGame(userChoice) {
+            const colors = ['red', 'green', 'blue'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+
+            if (userChoice === randomColor) {
+                document.getElementById("result").innerHTML = "🎉 You Win! Correct Guess: " + randomColor;
+            } else {
+                document.getElementById("result").innerHTML = "❌ Try Again! Correct Color was: " + randomColor;
+            }
+        }
+    </script>
+
+</body>
+</html>
